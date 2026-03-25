@@ -1,0 +1,15 @@
+{
+  "users": [
+    {"id": 1, "name": "Alice Johnson", "email": "alice@example.com", "role": "admin"},
+    {"id": 2, "name": "Bob Smith", "email": "bob@example.com", "role": "user"},
+    {"id": 3, "name": "Charlie Brown", "email": "charlie@example.com", "role": "user"}
+  ],
+  "posts": [
+    {"id": 1, "userId": 1, "title": "Getting Started with APIs", "body": "APIs are everywhere..."},
+    {"id": 2, "userId": 2, "title": "Python Best Practices", "body": "Use virtual environments..."}
+  ],
+  "comments": [
+    {"id": 1, "postId": 1, "name": "Great article!", "email": "reader@example.com"},
+    {"id": 2, "postId": 1, "name": "Very helpful", "email": "fan@example.com"}
+  ]
+}
